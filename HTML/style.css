@@ -1,0 +1,9 @@
+#nav_container{
+    background-color:powderblue;
+    color: red; 
+}
+#nav_bar ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
